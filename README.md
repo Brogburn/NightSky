@@ -30,6 +30,7 @@ The modified dataset (`filtered_hyg_v44.json`) is distributed under the same CC 
 The HYG database incorporates data from the Hipparcos Catalogue, Yale Bright Star Catalogue, and Gliese Catalogue of Nearby Stars.
 
 <br>
+
 ### City Location Database
 
 This project uses `cities500.json` from the [lmfmaier/cities-json](https://github.com/lmfmaier/cities-json) repository for city lookup and geographic coordinates.

@@ -104,7 +104,7 @@ export default function Sky() {
             const x = 400 - r * Math.sin(theta);
             const y = 400 - r * Math.cos(theta);
             if (star.id == 0) {
-              return <circle key={star.id} cx={x} cy={y} r={20} fill="white" />;
+              return <circle key={star.id} cx={x} cy={y} r={20} fill="yellow" />;
             }
             return (
               <circle

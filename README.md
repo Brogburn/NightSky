@@ -1,6 +1,7 @@
 This is my current version of my Night Sky rendering. As of now it provides a 2D celestial chart based off of your provided location and the current time. <br>
 As far as setting your location, you cannot currently input a custom latitude or longitude (though I plan to implement this feature). Instead you must select from a virtualized list of cities that can be quickly searched through.  <br>
-<h1>Roadmap</h1><br>
+<h1>Roadmap</h1>
+
 - Star data visible on star hover
 - show planets and moon
 - add planet/moon trajectories
@@ -8,7 +9,7 @@ As far as setting your location, you cannot currently input a custom latitude or
 - custom lat, lon, and date/time input
 - change rendering to a 3d interactive map
 - overall better ui
-<br><br>
+<br>
 
 ## Data Sources and Attribution
 
@@ -26,7 +27,7 @@ The modified dataset (`filtered_hyg_v44.json`) is distributed under the same CC 
 
 The HYG database incorporates data from the Hipparcos Catalogue, Yale Bright Star Catalogue, and Gliese Catalogue of Nearby Stars.
 
-<br><br>
+<br>
 ### City Location Database
 
 This project uses `cities500.json` from the [lmfmaier/cities-json](https://github.com/lmfmaier/cities-json) repository for city lookup and geographic coordinates.

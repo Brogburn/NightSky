@@ -1,5 +1,7 @@
 This is my current version of my Night Sky rendering. As of now it provides a 2D celestial chart based off of your provided location and the current time. <br>
-As far as setting your location, you cannot currently input a custom latitude or longitude (though I plan to implement this feature). Instead you must select from a virtualized list of cities that can be quickly searched through.  <br>
+When setting your location, you must search through a virtualized list as currently there is no custom lon/lat support.  <br>
+<img width="1906" height="941" alt="Screenshot 2026-12-29 205836" src="https://github.com/user-attachments/assets/6e049cd5-e6b3-48b4-8d82-ae73a386d73d" />
+
 <h1>Roadmap</h1>
 
 - Star data visible on star hover

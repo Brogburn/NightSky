@@ -200,6 +200,7 @@ export default function Sky() {
             const x = graphX - r * Math.sin(theta);
             const y = graphY - r * Math.cos(theta);
             if (star.id == 0) {
+<<<<<<< HEAD
               //evil sun
               return (
                 <circle key={star.id} cx={x} cy={y} r={20} fill="yellow" />
@@ -214,6 +215,9 @@ export default function Sky() {
                   fill="green"
                 />
               );
+=======
+              return <circle key={star.id} cx={x} cy={y} r={20} fill="yellow" />;
+>>>>>>> c8841547719759a687fa151b79314612d240a94b
             }
             return (
               <circle

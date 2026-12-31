@@ -1,6 +1,6 @@
 This is my current version of my Night Sky rendering. As of now it provides a 2D celestial chart based off of your provided location and the current time. <br>
 When setting your location, you must search through a virtualized list as currently there is no custom lon/lat support.  <br>
-<img width="1901" height="941" alt="nightSky" src="https://github.com/user-attachments/assets/1f5e291d-7a3c-4479-8926-9f868ec2de97" />
+<img width="1092" height="908" alt="nightSky(1)" src="https://github.com/user-attachments/assets/cbc74f5b-153c-4f22-b5fb-6ece06316c1c" />
 
 <h1>Roadmap</h1>
 
